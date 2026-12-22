@@ -11,6 +11,8 @@
 body{margin:0;background:#020202;color:#faf8ef;font:14px Arial,sans-serif}
 main,video,#closing{position:fixed;inset:0;width:100%;height:100%;overflow:hidden}
 video{object-fit:cover}
+.brand{position:absolute;top:max(3vh,env(safe-area-inset-top));left:calc(3vw + 8px);width:clamp(38px,4vw,58px);filter:drop-shadow(0 1px 5px #0009);pointer-events:none}
+video.title + .brand,video[hidden] + .brand{display:none}
 @media(max-aspect-ratio: 1/1){
  video.title{object-fit:contain;width:165%;left:-32.5%;mask-image:linear-gradient(transparent,black 30% 70%,transparent)}
 }
@@ -41,6 +43,7 @@ dialog a,dialog button{padding:0;text-decoration:underline;text-underline-offset
 <source media="(max-width: 800px)" src="mobile.mp4" type="video/mp4">
 <source src="desktop.mp4" type="video/mp4">
 </video>
+<img class="brand" src="./logo.svg" alt="NXTWAVES">
 <section id="closing" hidden>
 <div id="art" role="img" aria-label="NXTWAVES"></div>
 <nav aria-label="Main"><a href="./offerings/index.html">Product</a><button id="policy" aria-haspopup="dialog">Policy</button></nav>

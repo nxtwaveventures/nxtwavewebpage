@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0B2B3C"/><path d="M4 13c4-5 8-5 12 0s8 5 12 0" fill="none" stroke="#3FA7A0" stroke-width="3" stroke-linecap="round"/><path d="M4 21c4-5 8-5 12 0s8 5 12 0" fill="none" stroke="#F4B223" stroke-width="3" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 60 60" fill="none">
+  <title>NXTWAVES</title>
+  <rect x="-6" y="-6" width="60" height="60" rx="13" fill="#092631"/>
+  <path d="M7 39V20C7 6 15 5 21 18L27 30C33 43 41 42 41 28V9" stroke="#fffdf5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M16 39V29M32 19V9" stroke="#98e2ce" stroke-width="5" stroke-linecap="round"/>
+</svg>
