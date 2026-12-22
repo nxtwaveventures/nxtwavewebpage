@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NxtWaves: what we offer</title>
+<meta name="description" content="Tap who you are and see working AI systems we built: AI/ML recruitment, catalogue assistants, healthcare and marketing agents, with live demos and prices.">
+<link rel="canonical" href="https://nxtwaves.in/offerings/">
+<meta property="og:title" content="NxtWaves: what we offer">
+<meta property="og:description" content="Working AI systems you can open, with live demos and starting prices.">
+<meta property="og:url" content="https://nxtwaves.in/offerings/">
+<meta name="theme-color" content="#0B2B3C">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&display=swap">
+<style>
+  :root{--foam:#EEF5F2;--deep:#0B2B3C;--tide:#12596B;--surf:#3FA7A0;--sun:#F4B223;--mist:#B9D3CF;--bot:#ffffff;--me:#D6EFE9;--ink:#0B2B3C;--mute:#4f6b74}
+  *{box-sizing:border-box;min-width:0}
+  html,body{height:100%}
+  body{margin:0;background:var(--deep);color:var(--ink);font:400 16px/1.45 "Bricolage Grotesque",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+  .app{max-width:520px;height:100dvh;margin:0 auto;display:flex;flex-direction:column;background:var(--foam)}
+  header{display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:var(--deep);color:var(--foam)}
+  header a.back{color:var(--mist);text-decoration:none;font-size:34px;line-height:1;padding:2px 8px 6px;min-width:44px;text-align:center}
+  .av{width:40px;height:40px;border-radius:50%;background:var(--sun);color:var(--deep);display:grid;place-items:center;font-weight:700;font-size:15px;flex:none}
+  .who b{display:block;font-size:17px}
+  .who span{font-size:13px;color:var(--mist)}
+  .chat{flex:1;overflow-y:auto;padding:14px 10px 8px;display:flex;flex-direction:column;gap:6px;overscroll-behavior:contain;
+    background-image:radial-gradient(circle at 1px 1px,rgba(18,89,107,.10) 1px,transparent 0);background-size:18px 18px}
+  .chat>*{flex-shrink:0}
+  .day{align-self:center;background:#dcebe6;color:var(--mute);font-size:12px;padding:4px 10px;border-radius:8px;margin:4px 0}
+  .msg{max-width:86%;padding:8px 11px 6px;border-radius:12px;box-shadow:0 1px 1px rgba(11,43,60,.12);position:relative;white-space:pre-line}
+  .msg.bot{align-self:flex-start;background:var(--bot);border-top-left-radius:3px}
+  .msg.me{align-self:flex-end;background:var(--me);border-top-right-radius:3px}
+  .msg time{display:block;text-align:right;font-size:11px;color:var(--mute);margin-top:2px}
+  .msg.card{white-space:normal;padding:0;overflow:hidden;width:86%}
+  .card .top{background:var(--deep);color:var(--foam);padding:10px 12px}
+  .card .top b{display:block;font-size:17px;line-height:1.2}
+  .card .top span{font-size:12.5px;color:var(--mist)}
+  .card .body{padding:10px 12px 8px}
+  .nums{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .num{background:var(--foam);border-radius:8px;padding:6px 8px;flex:1 1 30%}
+  .num strong{display:block;font-size:18px;font-weight:700;white-space:nowrap}
+  .num span{font-size:12px;color:var(--mute);line-height:1.25;display:block}
+  .card dl{margin:0;font-size:14.5px}
+  .card dt{font-weight:700;margin-top:6px;font-size:13px;color:var(--tide)}
+  .card dd{margin:0}
+  .card details summary{cursor:pointer;color:var(--tide);font-weight:500;font-size:14px;padding:6px 0;min-height:32px}
+  .card .note{font-size:12.5px;color:var(--mute);margin-top:6px}
+  .cta{display:block;text-align:center;border-top:1px solid #e3ece9;padding:11px;color:var(--tide);font-weight:700;text-decoration:none}
+  .cta:active{background:var(--foam)}
+  .offer{padding:8px 0;border-bottom:1px solid #e3ece9}
+  .offer:last-child{border-bottom:0}
+  .offer b{display:flex;justify-content:space-between;gap:8px}
+  .offer b em{flex:none;font-style:normal;white-space:nowrap;color:var(--tide)}
+  .offer span{font-size:14px;color:var(--mute)}
+  .typing{align-self:flex-start;background:var(--bot);border-radius:12px;padding:10px 14px;display:flex;gap:4px;box-shadow:0 1px 1px rgba(11,43,60,.12)}
+  .typing i{width:7px;height:7px;border-radius:50%;background:var(--mist);animation:b 1s infinite}
+  .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+  @keyframes b{50%{transform:translateY(-4px);background:var(--surf)}}
+  .msg,.typing{animation:in .22s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}}
+  @media (prefers-reduced-motion:reduce){.msg,.typing,.typing i{animation:none}}
+  footer{background:#e4efeb;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #d3e3de}
+  .replies{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+  .replies::-webkit-scrollbar{display:none}
+  .replies button{flex:none;font:500 15px "Bricolage Grotesque",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--tide);background:#fff;color:var(--deep);cursor:pointer}
+  .replies button.main{background:var(--deep);color:var(--foam);border-color:var(--deep)}
+  .replies button:focus-visible,.cta:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+  .hint{font-size:12px;color:var(--mute);text-align:center;margin-top:5px}
+  a{color:var(--tide)}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <a class="back" href="/" aria-label="Back to nxtwaves.in">‹</a>
+    <div class="av" aria-hidden="true">NW</div>
+    <div class="who"><b>NxtWaves</b><span>AI systems that do real work</span></div>
+  </header>
+  <main class="chat" id="chat" aria-live="polite"><div class="day">Today</div></main>
+  <footer>
+    <div class="replies" id="replies" role="group" aria-label="Reply options"></div>
+    <div class="hint">Tap a reply · every demo link is live</div>
+  </footer>
+</div>
+<script>
+{
+const who=[
+ {id:'gcc',label:'GCC / tech leader',say:'We hire senior AI and ML engineers for you. Our platform scores each candidate against your job description with a confidence level. You shortlist and book interviews in one portal.',cases:['tvl'],offers:['tvl']},
+ {id:'owner',label:'Business owner',say:'Tell us the one task your team repeats every day. Here\'s an assistant that replaced 60 MB PDF catalogues sent over WhatsApp.',cases:['cat','marigold'],offers:['assess','poc']},
+ {id:'consult',label:'Consulting firm',say:'We can be your AI delivery partner. You keep the client; we scope, build and hand over working systems like these.',cases:['cat','tvl'],offers:['poc','arch']},
+ {id:'investor',label:'Investor',say:'We help portfolio companies with two things: hiring senior AI engineers, and getting a first AI workflow live quickly and cheaply.',cases:['tvl','cat'],offers:['tvl','assess']},
+ {id:'health',label:'Healthcare',say:'We work on healthcare AI. Here\'s our work for a clinical AI validation company.',cases:['plexus','api'],offers:['assess','arch']},
+ {id:'women',label:'Woman entrepreneur',say:'You don\'t need a tech team to use AI. Bring one problem to a workshop and leave with something working.',cases:['marigold','cat'],offers:['workshop','assess']}
+];
+const cases={
+ tvl:{t:'Talent Vector Labs: AI hiring platform',f:'Specialist AI/ML recruitment',
+  p:'Companies hiring senior AI engineers get hundreds of CVs, and interview scheduling over email and WhatsApp takes days.',
+  b:'A client portal: upload a JD, see ranked matches with a confidence score, shortlist, share interview slots, get reminders and give feedback.',
+  h:'A JD-matching engine that gives typed decisions with calibrated confidence. It runs on serverless AWS, with an interview board room and automatic 15-minute reminders.',
+  n:[['57','vetted candidates in our AI/ML pool'],['5 of 17','hiring steps run with no human'],['≈ $30','a month, planned running cost']],
+  link:['https://www.talentvector.in','Open talentvector.in'],note:'The client portal holds real candidate data, so we demo it on request.'},
+ cat:{t:'Product-catalogue AI assistant',f:'AI workflow automation',
+  p:'Gulf electrical distributors were sending 60 MB PDF catalogues over WhatsApp, so customers couldn\'t find the right part.',
+  b:'A chat assistant that answers product questions straight from the catalogue, with part details and the right contact.',
+  h:'It retrieves only the relevant catalogue pages, which keeps it on a free AI tier, and rotates across six models to stay within each model\'s quota. About 90% of the build can be reused for the next distributor.',
+  n:[['60 MB','PDFs replaced by one chat link'],['₹0','AI usage cost on the free tier'],['≈ 90%','reusable for the next client']],
+  link:['https://electrific-assistant.vercel.app','Try the live assistant'],note:'Built as a demo using a distributor\'s public catalogue.'},
+ plexus:{t:'Plexus AI: clinical AI validation',f:'Healthcare technology',
+  p:'Hospitals need evidence before they trust a clinical AI tool. Plexus AI runs that validation inside hospitals.',
+  b:'The public website and positioning: the validation flow, the pilot story and a clear contact path for hospitals and AI vendors.',
+  h:'A React site with all copy in one config file so the founder can update it, and confidential partner documents kept out of the public build.',
+  n:[],link:['https://plexusai.in','Open plexusai.in'],note:'Website and positioning work.'},
+ marigold:{t:'Marigold UI: AI marketing agents',f:'AI for small-business marketing',
+  p:'Small businesses get generic AI content that doesn\'t bring customers, and nobody checks the claims.',
+  b:'A team of AI agents. You state the problem, they work out the plan and draft the work. Every result is tied to a number you can count.',
+  h:'Each client\'s work is kept separate. Facts are kept apart from assumptions, and the owner approves everything before it goes out.',
+  n:[],link:['https://marigoldui.com','Open marigoldui.com'],note:'Talent Vector Labs is its first client.'},
+ api:{t:'Expert APIs for AI agents',f:'Indian regulatory and hiring data',
+  p:'AI assistants guess when asked about Indian medicines, BIS standards, food labels or interview rubrics.',
+  b:'Five tools that return sourced, structured answers: medicine facts, BIS compliance check, food label checker, resume–JD match score, and customer plans with interview rubrics.',
+  h:'Each tool returns JSON and cites its source, priced per result with no charge for failed runs, and any AI agent can call it.',
+  n:[],link:['https://apify.com/anamika67','See the tools on Apify'],note:'Built and run by NxtWaves.'}
+};
+const offers={
+ tvl:['AI/ML recruitment','Senior AI engineers, architects and tech leaders','Mandate fee'],
+ assess:['AI Opportunity Assessment','Workflow analysis and an AI adoption roadmap','from ₹25,000'],
+ poc:['AI Proof of Concept','A scoped, working prototype on your data','from ₹75,000'],
+ arch:['AI Architecture Advisory','Cloud, AI tools, integration and solution design','from ₹15,000'],
+ workshop:['Corporate AI Workshop','Practical AI adoption for business leaders','from ₹30,000']
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chat=document.getElementById('chat'),rep=document.getElementById('replies');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const now=()=>new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
+let cur=null,shown=new Set(),queue=Promise.resolve();
+const down=()=>chat.scrollTo({top:chat.scrollHeight,behavior:reduce?'auto':'smooth'});
+const wait=ms=>new Promise(r=>setTimeout(r,reduce?0:ms));
+function add(html,cls){const d=document.createElement('div');d.className='msg '+cls;d.innerHTML=html;chat.appendChild(d);down();return d}
+function bot(items){
+  queue=queue.then(async()=>{
+    for(const it of items){
+      const t=document.createElement('div');t.className='typing';t.setAttribute('aria-label','typing');t.innerHTML='<i></i><i></i><i></i>';chat.appendChild(t);down();
+      await wait(typeof it==='string'?Math.min(1100,350+it.length*6):700);t.remove();
+      if(typeof it==='string')add(esc(it)+`<time>${now()}</time>`,'bot');else add(it.html,'bot '+(it.cls||''));
+    }
+  });return queue;
+}
+function me(text){add(esc(text)+`<time>${now()} ✓✓</time>`,'me')}
+function cardHTML(k){const c=cases[k];shown.add(k);return {cls:'card',html:`<div class="top"><b>${esc(c.t)}</b><span>${esc(c.f)}</span></div><div class="body">
+  ${c.n.length?`<div class="nums">${c.n.map(([a,b])=>`<div class="num"><strong>${esc(a)}</strong><span>${esc(b)}</span></div>`).join('')}</div>`:''}
+  <dl><dt>The problem</dt><dd>${esc(c.p)}</dd><dt>What we built</dt><dd>${esc(c.b)}</dd></dl>
+  <details><summary>How we did it</summary><div style="font-size:14.5px">${esc(c.h)}</div></details>
+  <div class="note">${esc(c.note)}</div></div>
+  ${c.link?`<a class="cta" href="${c.link[0]}" target="_blank" rel="noopener">${esc(c.link[1])} ↗</a>`:''}`}}
+function offersHTML(){const o=cur?[...cur.offers,...Object.keys(offers).filter(k=>!cur.offers.includes(k))]:Object.keys(offers);
+  return {cls:'card',html:`<div class="top"><b>What you can buy</b><span>Starting prices · final scope agreed in writing</span></div><div class="body">${o.map(k=>`<div class="offer"><b>${esc(offers[k][0])}<em>${esc(offers[k][2])}</em></b><span>${esc(offers[k][1])}</span></div>`).join('')}</div>`}}
+function replies(list){rep.innerHTML=list.map(([id,l],i)=>`<button data-r="${id}" class="${i===0?'main':''}">${esc(l)}</button>`).join('');rep.scrollLeft=0;down()}
+const audienceReplies=()=>replies(who.map(w=>['w:'+w.id,w.label]));
+function next(){const more=Object.keys(cases).some(k=>!shown.has(k));
+  replies([['prices','See prices'],...(more?[['more','Another example']]:[]),['how','How we work'],['talk','Talk to us'],['restart','Start over']])}
+async function pick(id,silent){
+  const w=who.find(x=>x.id===id);if(!w)return;cur=w;shown=new Set();
+  if(!silent)me(w.label);
+  history.replaceState(null,'','#'+w.id);rep.innerHTML='';
+  await bot([w.say,...w.cases.map(cardHTML),'What would you like to see next?']);next();
+}
+async function onReply(r,label){
+  me(label);rep.innerHTML='';
+  if(r.startsWith('w:'))return pick(r.slice(2),true);
+  if(r==='prices')await bot([offersHTML(),'Every engagement starts with a short call to agree what we\'ll measure.']);
+  if(r==='more'){const k=Object.keys(cases).find(k=>!shown.has(k));await bot(['Here\'s another one.',cardHTML(k)])}
+  if(r==='how')await bot(['How we work:\n\n1. You tell us the problem, in your own words.\n2. We agree the number we\'ll move: hires, enquiries or hours saved.\n3. AI agents do the work, and you see progress on a dashboard.\n4. A human approves anything that goes out in your name. No invented claims.']);
+  if(r==='talk'){await bot([{html:`Write to us at <b>support@nxtwaves.in</b>: one line about what you're building is enough.<br><a href="mailto:support@nxtwaves.in?subject=Enquiry%20from%20nxtwaves.in%2Fofferings">Open email</a> · <a href="#" data-copy="support@nxtwaves.in">Copy address</a><time>${now()}</time>`}])}
+  if(r==='restart'){cur=null;history.replaceState(null,'',location.pathname);await bot(['Sure. Who are you?']);return audienceReplies()}
+  next();
+}
+rep.addEventListener('click',e=>{const b=e.target.closest('button');if(b)onReply(b.dataset.r,b.textContent)});
+chat.addEventListener('click',async e=>{const a=e.target.closest('[data-copy]');if(!a)return;e.preventDefault();
+  try{await navigator.clipboard.writeText(a.dataset.copy);a.textContent='Copied ✓'}catch{a.textContent='support@nxtwaves.in'}});
+const start=location.hash.slice(1);
+bot(['Hi, welcome to NxtWaves.','We build AI systems that do real work, and we\'ll show you them running instead of describing them.']).then(()=>{
+  if(who.some(w=>w.id===start))pick(start);else{bot(['Who are you?']).then(audienceReplies)}
+});
+}
+</script>
+</body>
+</html>
